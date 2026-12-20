@@ -27,7 +27,7 @@ class Settings(BaseSettings):
     ADMIN_PASSWORD: str = os.environ.get("ADMIN_PASSWORD") or ""
 
     CORS_ORIGINS: List[str] = [
-        "http://localhost:3000",
+        "https://school-management-frontend-nu-dun.vercel.app"
         "http://127.0.0.1:3000",
         "http://localhost:5173",
     ]
